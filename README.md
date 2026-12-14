@@ -24,7 +24,7 @@ Based on the pooled analytics performed in this study:
 * `Data & Society - Final Project.pdf`: The final academic report detailing the motivation, literature review, and discussion of results.
 * `README.md`: Project documentation.
 
-## 🛠️ Data Sources
+## Data Sources
 This project utilizes dynamic data fetching (no local CSVs required) from the following sources:
 * **World Bank (via API):** GDP (current USD) and Renewable Energy Consumption (% of total).
 * **Our World in Data (OWID) & Ember:** Renewable electricity generation (TWh) and $CO_{2}$ emissions.
